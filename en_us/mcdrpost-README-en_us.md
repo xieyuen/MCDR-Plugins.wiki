@@ -194,6 +194,8 @@ The following [Configuration Table](#configuration-table) shows the content of t
 
 Click [here](mcdrpost-custom_handler-en_us) to go to the MCDRpost Custom Handler documentation
 
+---
+
 <a id="fn1">[1]</a> Minecraft 1.20.5 uses components instead of tag, causing commands to fail to execute, see Flyky/MCDRpost#10 for Minecraft error. <a href="#top">↑</a>
 
 <a id="fn2">[2]</a> Theoretically, using custom Handler can adapt to any version, but the plugin **itself does not support** versions below 1.13, see [Custom Handler](mcdrpost-custom_handler-en_us) for reasons. <a href="#top">↑</a>

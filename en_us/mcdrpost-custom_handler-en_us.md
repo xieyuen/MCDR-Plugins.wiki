@@ -255,4 +255,6 @@ register_handler(
 )
 ```
 
+---
+
 <a id="fn1">[1]</a> Before 1.13, there was no `/data` command, to get player items you need to install plugins on the server, but MCDR's main point is not to modify the server, so this plugin does not consider supporting older versions. <a href="#top">↑</a>

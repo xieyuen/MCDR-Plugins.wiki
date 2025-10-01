@@ -195,6 +195,8 @@ OrderJsonFile = OrderJsonDirectory + 'PostOrders.json'
 
 点击 [此处](mcdrpost-custom_handler) 跳转至 MCDRpost 的自定义 Handler 文档
 
+---
+
 <a id="fn1">[1]</a> Minecraft 1.20.5 用 components 代替了 tag，导致命令不能执行，Minecraft 报错见 Flyky/MCDRpost#10. <a href="#top">↑</a>
 
 <a id="fn2">[2]</a> 理论上使用自定义 Handler 就可以适配任何版本，但是插件**本身没有兼容**低于 1.13 的版本，原因见 [Custom Handler](mcdrpost-custom_handler). <a href="#top">↑</a>
