@@ -13,12 +13,12 @@ which are written in English and Simplified Chinese.
   - source: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/MCDRpost>
   - dev branch: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/MCDRpost>
   - Documentation:
-    - [README](README-en_us)
-    - [Custom Handler](custom_handler-en_us)
-    - [Migration Guide](migration-en_us)
-    - [Changelog](changelog-en_us)
+    - [README](mcdrpost-README-en_us)
+    - [Custom Handler](mcdrpost-custom_handler-en_us)
+    - [Migration Guide](mcdrpost-migration-en_us)
+    - [Changelog](mcdrpost-changelog-en_us)
 - Develop Handler
   - source: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/DevelopHandler>
   - dev branch: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/develop-handler>
   - Documentation:
-    - [README](README-en_us)
+    - [README](develop_handler-README-en_us)
