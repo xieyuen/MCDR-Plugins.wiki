@@ -10,7 +10,7 @@
 
 因为输出是这样的：
 
-``log
+```log
 [11:02:30] [Server thread/INFO]: [Not Secure] [Test] !!po pl
 ```
 
