@@ -12,12 +12,12 @@
   - 源代码: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/MCDRpost>
   - 开发分支: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/MCDRpost>
   - 文档:
-    - [README](mcdrpost-README)
-    - [自定义 Handler](mcdrpost-custom_handler)
-    - [迁移指南](mcdrpost-migration)
-    - [更新日志](mcdrpost-changelog)
+    - [README](README)
+    - [自定义 Handler](custom_handler)
+    - [迁移指南](migration)
+    - [更新日志](changelog)
 - Develop Handler
   - 源代码: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/DevelopHandler>
   - 开发分支: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/develop-handler>
   - 文档:
-    - [README](develop_handler-README)
+    - [README](README)

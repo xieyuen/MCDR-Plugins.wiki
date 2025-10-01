@@ -13,7 +13,7 @@
 > 1. Version `2.x` of the plugin has stopped updating and does not support Minecraft 1.20.5 or higher versions[^1]
 > 2. Version `3.x` of the plugin is incompatible with the old version (`2.x`). It is recommended to clear the transit station when upgrading to the new version or manually change the data structure
 
-*Added on 2025 6th Sept.*: Automatic upgrade conversion of old version data files has been implemented, see [README](mcdrpost-migration) or [release](https://github.com/xieyuen/MCDR-Plugins/releases/tag/mcdrpost-migration)
+*Added on 2025 6th Sept.*: Automatic upgrade conversion of old version data files has been implemented, see [Migration Guide](migration-en_us) or [release](https://github.com/xieyuen/MCDR-Plugins/releases/tag/mcdrpost-migration)
 
 - If you load the new version directly, the old order data cannot be loaded, but the original data still exists, and a new empty file `orders.json` will be created to store order data
 
@@ -193,7 +193,7 @@ The following [Configuration Table](#configuration-table) shows the content of t
 > [!NOTE]
 > This is custom content for advanced users. If you have no issues using the plugin, you can ignore this section
 
-Click [here](mcdrpost-custom_handler) to go to the MCDRpost Custom Handler documentation
+Click [here](custom_handler-en_us) to go to the MCDRpost Custom Handler documentation
 
 [^1]: Minecraft 1.20.5 uses components instead of tag, causing commands to fail to execute, see Flyky/MCDRpost#10 for Minecraft error
 [^2]: Theoretically, using custom Handler can adapt to any version, but the plugin **itself does not support** versions below 1.13, see [Custom Handler](mcdrpost-custom_handler) for reasons
