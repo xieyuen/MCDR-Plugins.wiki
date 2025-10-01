@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 [English](Home) | **简体中文**
 
 <div align="center">

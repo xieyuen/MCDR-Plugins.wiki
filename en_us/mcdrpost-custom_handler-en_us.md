@@ -1,6 +1,6 @@
 # MCDRpost API: Custom Handler
 
-Generally, MCDRpost can adapt to most servers, but for some special cases (such as adapting to version 1.9)[^1], MCDRpost may not meet the requirements.
+Generally, MCDRpost can adapt to most servers, but for some special cases (such as adapting to version 1.9)<a href="#fn1">[1]</a>, MCDRpost may not meet the requirements.
 Considering the compatibility of the plugin with Minecraft, the plugin exposes certain APIs for adapting to some special Minecraft servers.
 
 ## Core API Overview
@@ -255,4 +255,4 @@ register_handler(
 )
 ```
 
-[^1]: Before 1.13, there was no `/data` command, to get player items you need to install plugins on the server, but MCDR's main point is not to modify the server, so this plugin does not consider supporting older versions
+<a id="fn1">[1]</a> Before 1.13, there was no `/data` command, to get player items you need to install plugins on the server, but MCDR's main point is not to modify the server, so this plugin does not consider supporting older versions. <a href="#top">↑</a>

@@ -5,12 +5,12 @@
 - 原作者: [Flyky](https://github.com/Flyky)
 - 原仓库: [MCDRpost](https://github.com/Flyky/MCDRpost)
 - 维护者: [xieyuen](https://github.com/xieyuen)
-- LICENSE: [GPL 3.0](../../LICENSE)
+- LICENSE: GPL 3.0
 
 ## 更新信息
 
 > [!WARNING]
-> 1. 插件的 `2.x` 版本已经停止更新，并且不支持 Minecraft 1.20.5 或者更高版本[^1]
+> 1. 插件的 `2.x` 版本已经停止更新，并且不支持 Minecraft 1.20.5 或者更高版本<a href="#fn1">[1]</a>
 > 2. 插件的 `3.x` 版本与旧版（`2.x`）不兼容，升级新版本建议清空中转站或者手动改变数据结构
 
 *Added on 2025 6th Sept.*: 已经实现了旧版本数据文件的自动升级转换，见 [迁移指南](mcdrpost-migration) 或者 [release](https://github.com/xieyuen/MCDR-Plugins/releases/tag/mcdrpost-migration)
@@ -31,7 +31,7 @@ A MCDR plugin for post/teleport items
 - Python >= 3.10
 - MCDReforged >= 2.15.0
 - [Minecraft Data API](https://github.com/MCDReforged/MinecraftDataAPI) 任意版本
-- Minecraft >= 1.13 (如果不使用自定义 Handler)[^2]
+- Minecraft >= 1.13 (如果不使用自定义 Handler)<a href="#fn2">[2]</a>
 
 > [!IMPORTANT]
 > 我们十分推荐开启服务器的 RCON
@@ -195,5 +195,6 @@ OrderJsonFile = OrderJsonDirectory + 'PostOrders.json'
 
 点击 [此处](mcdrpost-custom_handler) 跳转至 MCDRpost 的自定义 Handler 文档
 
-[^1]: Minecraft 1.20.5 用 components 代替了 tag，导致命令不能执行，Minecraft 报错见 Flyky/MCDRpost#10
-[^2]: 理论上使用自定义 Handler 就可以适配任何版本，但是插件**本身没有兼容**低于 1.13 的版本，原因见 [Custom Handler](mcdrpost-custom_handler)
+<a id="fn1">[1]</a> Minecraft 1.20.5 用 components 代替了 tag，导致命令不能执行，Minecraft 报错见 Flyky/MCDRpost#10. <a href="#top">↑</a>
+
+<a id="fn2">[2]</a> 理论上使用自定义 Handler 就可以适配任何版本，但是插件**本身没有兼容**低于 1.13 的版本，原因见 [Custom Handler](mcdrpost-custom_handler). <a href="#top">↑</a>
