@@ -4,7 +4,7 @@ This is a Handler for testing MCDR plugin interactions, allowing MCDR to recogni
 
 ## Development Background
 
-When I was developing [MCDRpost](../MCDRpost/README.md), I wanted to test if the interaction was working properly, but I didn't want to start the Minecraft client, nor did I want to look at the client information at the time. I wanted to use `execute as Test run say <command>` to directly replace fake players sending commands for testing, but MCDR does not recognize direct `say` commands.
+When I was developing [MCDRpost](mcdrpost-README), I wanted to test if the interaction was working properly, but I didn't want to start the Minecraft client, nor did I want to look at the client information at the time. I wanted to use `execute as Test run say <command>` to directly replace fake players sending commands for testing, but MCDR does not recognize direct `say` commands.
 
 Because the output is like this:
 

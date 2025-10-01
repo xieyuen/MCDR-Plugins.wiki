@@ -4,13 +4,13 @@
 
 ## 开发背景
 
-我在开发 [MCDRpost](../MCDRpost/README.md) 的时候会想着测试交互有没有问题，但是又不想开 Minecraft 客户端，
+我在开发 [MCDRpost](mcdrpost-README) 的时候会想着测试交互有没有问题，但是又不想开 Minecraft 客户端，
 也暂时不想看客户端的信息，就想使用 `execute as Test run say <command>` 直接代替假人发送命令来测试，
 但是直接 `say` MCDR 是不识别的
 
 因为输出是这样的：
 
-```log
+``log
 [11:02:30] [Server thread/INFO]: [Not Secure] [Test] !!po pl
 ```
 

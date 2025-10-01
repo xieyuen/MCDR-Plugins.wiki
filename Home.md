@@ -1,4 +1,4 @@
-**English** | [简体中文](Home_zh_cn.md)
+**English** | [简体中文](Home_zh_cn)
 
 <div align="center">
 <h1>✨Welcome to the MCDR-Plugins wiki!✨</h1>
@@ -13,12 +13,12 @@ which are written in English and Simplified Chinese.
   - source: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/MCDRpost>
   - dev branch: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/MCDRpost>
   - Documentation:
-    - [README](en_us/mcdrpost/README.md)
-    - [Custom Handler](en_us/mcdrpost/custom_handler.md)
-    - [Migration Guide](en_us/mcdrpost/migration.md)
-    - [Changelog](en_us/mcdrpost/changelog.md)
+    - [README](mcdrpost-README)
+    - [Custom Handler](mcdrpost-custom_handler)
+    - [Migration Guide](mcdrpost-migration)
+    - [Changelog](mcdrpost-changelog)
 - Develop Handler
   - source: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/DevelopHandler>
   - dev branch: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/develop-handler>
   - Documentation:
-    - [README](en_us/develop_handler/README.md)
+    - [README](develop_handler-README)

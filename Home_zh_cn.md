@@ -1,4 +1,4 @@
-[English](Home.md) | **简体中文**
+[English](Home) | **简体中文**
 
 <div align="center">
 <h1>✨欢迎来到 MCDR-Plugins 的 Wiki!✨</h1>
@@ -12,12 +12,12 @@
   - 源代码: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/MCDRpost>
   - 开发分支: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/MCDRpost>
   - 文档:
-    - [README](zh_cn/mcdrpost/README.md)
-    - [自定义 Handler](zh_cn/mcdrpost/custom_handler.md)
-    - [迁移指南](zh_cn/mcdrpost/migration.md)
-    - [更新日志](zh_cn/mcdrpost/changelog.md)
+    - [README](mcdrpost-README)
+    - [自定义 Handler](mcdrpost-custom_handler)
+    - [迁移指南](mcdrpost-migration)
+    - [更新日志](mcdrpost-changelog)
 - Develop Handler
   - 源代码: <https://github.com/xieyuen/MCDR-Plugins/tree/master/src/DevelopHandler>
   - 开发分支: <https://github.com/xieyuen/MCDR-Plugins/tree/dev/develop-handler>
   - 文档:
-    - [README](zh_cn/develop_handler/README.md)
+    - [README](develop_handler-README)
